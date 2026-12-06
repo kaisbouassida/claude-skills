@@ -357,3 +357,8 @@ Works well with:
 **Architecture**: 9-step journey covering all major decision dimensions. State object persists selections across steps. Summary aggregates everything.
 
 **Accessibility Note**: High contrast neobrutalism actually helps accessibility — clear borders, distinct states, no subtle gradients.
+
+## Amélioration continue
+
+- **Quand noter** : quand l'utilisateur corrige un résultat de ce skill ou change sa façon de faire, ajouter une ligne datée dans `references/retours.md` (ce qui a été corrigé, la règle à suivre ensuite).
+- **Relire** : `references/retours.md` avant chaque usage du skill.
